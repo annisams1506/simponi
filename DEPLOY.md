@@ -11,6 +11,22 @@ Panduan singkat untuk deploy Frontend (Vite) ke **Vercel** dan Backend (Express 
   - Backend (Render): `JWT_SECRET` (wajib), `PORT` (opsional)
   - Frontend (Vercel): `VITE_API_BASE` (mis. `https://<your-backend-url>`)
 
+## Repository 🔗
+- Repo: https://github.com/annisams1506/simponi
+
+Jika repo belum menerima push dari lokal Anda, jalankan di komputer Anda:
+
+```bash
+git remote add origin https://github.com/annisams1506/simponi.git
+git branch -M main
+git push -u origin main
+```
+
+Jika push gagal karena otentikasi, gunakan salah satu opsi berikut:
+- Gunakan Personal Access Token (PAT) dengan scope `repo` untuk HTTPS push, atau
+- Konfigurasi SSH key dan pakai URL SSH: `git@github.com:annisams1506/simponi.git`.
+
+
 ---
 
 ## Prasyarat
